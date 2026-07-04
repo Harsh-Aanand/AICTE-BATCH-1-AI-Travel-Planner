@@ -1,0 +1,18 @@
+{
+  "app_name": "AI Travel Planner for Students",
+  "model": "gemini-2.5-flash",
+  "default_travel_profile": {
+    "destination": "Goa, India",
+    "budget": "₹8000 total for 3 days",
+    "dates": "3 days, next weekend",
+    "travelers": "2 students",
+    "interests": ["Beaches", "Local food", "Nightlife", "History"],
+    "travel_style": ["Backpacking", "Public transport", "Hostel stays"],
+    "restrictions": ["No alcohol", "Vegetarian food only"]
+  },
+  "features": {
+    "itinerary_planner": true,
+    "place_analysis": true,
+    "travel_qna": true
+  }
+}
